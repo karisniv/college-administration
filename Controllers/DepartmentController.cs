@@ -1,8 +1,8 @@
 ﻿
 using Microsoft.AspNetCore.Mvc;
-using CollegeAdministrationAPI.DTO;
-using CollegeAdministrationAPI.Services;
 using CollegeAdministrationAPI.Models;
+using CollegeAdministrationAPI.DTO.Department;
+using CollegeAdministrationAPI.Services.Department;
 
 namespace CollegeAdministrationAPI.Controllers
 {

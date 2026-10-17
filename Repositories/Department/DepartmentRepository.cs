@@ -1,9 +1,9 @@
 ﻿
 using Microsoft.EntityFrameworkCore;
 using CollegeAdministrationAPI.Data;
-using CollegeAdministrationAPI.Models;
+using DepartmentModel = CollegeAdministrationAPI.Models.Department;
 
-namespace CollegeAdministrationAPI.Repositories
+namespace CollegeAdministrationAPI.Repositories.Department
 {
     public class DepartmentRepository : IDepartmentRepository
     {
@@ -14,18 +14,18 @@ namespace CollegeAdministrationAPI.Repositories
             _context = context;
         }
 
-        public async Task<IEnumerable<Department>> GetAllAsync()
+        public async Task<IEnumerable<DepartmentModel>> GetAllAsync()
         {
             return await _context.Departments.ToListAsync();
         }
 
-        public async Task<Department?> GetByIdAsync(int id)
+        public async Task<DepartmentModel?> GetByIdAsync(int id)
         {
             return await _context.Departments
                 .FirstOrDefaultAsync(d => d.DepartmentId == id);
         }
         //create
-        public async Task<Department> CreateAsync(Department department)
+        public async Task<DepartmentModel> CreateAsync(DepartmentModel department)
         {
             await _context.Departments.AddAsync(department);
             await _context.SaveChangesAsync();
@@ -33,7 +33,7 @@ namespace CollegeAdministrationAPI.Repositories
             return department;
         }
         //update
-        public async Task<bool> UpdateAsync(Department department)
+        public async Task<bool> UpdateAsync(DepartmentModel department)
         {
             var existingDepartment = await _context.Departments
                 .FirstOrDefaultAsync(d => d.DepartmentId == department.DepartmentId);
@@ -66,7 +66,5 @@ namespace CollegeAdministrationAPI.Repositories
 
             return true;
         }
-
-
     }
 }

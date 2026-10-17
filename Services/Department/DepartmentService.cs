@@ -1,35 +1,34 @@
 ﻿
-using CollegeAdministrationAPI.Models;
-using CollegeAdministrationAPI.Repositories;
+using DepartmentModel = CollegeAdministrationAPI.Models.Department;
+using CollegeAdministrationAPI.Repositories.Department;
 
-namespace CollegeAdministrationAPI.Services
+namespace CollegeAdministrationAPI.Services.Department
 {
     public class DepartmentService : IDepartmentService
     {
         private readonly IDepartmentRepository departmentRepository;
 
-        public DepartmentService(
-            IDepartmentRepository _departmentRepository)
+        public DepartmentService(IDepartmentRepository _departmentRepository)
         {
             departmentRepository = _departmentRepository;
         }
 
-        public async Task<IEnumerable<Department>> GetAll()
+        public async Task<IEnumerable<DepartmentModel>> GetAll()
         {
             return await departmentRepository.GetAllAsync();
         }
-        public async Task<Department?> GetById(int id)
+
+        public async Task<DepartmentModel?> GetById(int id)
         {
             return await departmentRepository.GetByIdAsync(id);
         }
         //create
-
-        public async Task<Department> Create(Department department)
+        public async Task<DepartmentModel> Create(DepartmentModel department)
         {
             return await departmentRepository.CreateAsync(department);
         }
         //update
-        public async Task<bool> Update(int id, Department department)
+        public async Task<bool> Update(int id, DepartmentModel department)
         {
             var existingDepartment = await departmentRepository.GetByIdAsync(id);
 
@@ -55,7 +54,5 @@ namespace CollegeAdministrationAPI.Services
 
             return await departmentRepository.DeleteAsync(id);
         }
-
-
     }
 }

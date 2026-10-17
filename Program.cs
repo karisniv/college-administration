@@ -1,7 +1,7 @@
-using CollegeAdministrationAPI.Services;
-using CollegeAdministrationAPI.Repositories;
 using Microsoft.EntityFrameworkCore;
 using CollegeAdministrationAPI.Data;
+using CollegeAdministrationAPI.Repositories.Department;
+using CollegeAdministrationAPI.Services.Department;
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();
 builder.Services.AddScoped<IDepartmentService, DepartmentService>();
