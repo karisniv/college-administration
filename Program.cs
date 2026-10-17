@@ -1,6 +1,10 @@
+using CollegeAdministrationAPI.Services;
+using CollegeAdministrationAPI.Repositories;
 using Microsoft.EntityFrameworkCore;
 using CollegeAdministrationAPI.Data;
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();
+builder.Services.AddScoped<IDepartmentService, DepartmentService>();
 builder.Services.AddDbContext<CollegeDbContext>(options =>
     options.UseSqlServer(
         builder.Configuration.GetConnectionString("CollegeDb")));
