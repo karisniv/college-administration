@@ -14,5 +14,8 @@ namespace CollegeAdministrationAPI.Data
 
         }
         public DbSet<Department> Departments { get; set; }
+        public DbSet<Student> Students { get; set; }
+        public DbSet<Faculty> FacultyMembers { get; set; }
+        public DbSet<Course> Courses { get; set; }
     }
 }
