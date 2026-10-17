@@ -1,4 +1,9 @@
+using Microsoft.EntityFrameworkCore;
+using CollegeAdministrationAPI.Data;
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddDbContext<CollegeDbContext>(options =>
+    options.UseSqlServer(
+        builder.Configuration.GetConnectionString("CollegeDb")));
 
 // Add services to the container.
 
