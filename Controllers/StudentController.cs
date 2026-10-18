@@ -74,5 +74,88 @@ namespace CollegeAdministrationAPI.Controllers
 
             return Ok(studentDTO);
         }
+
+
+        [HttpPost("CreateStudent")]
+        public async Task<ActionResult<StudentResponseDTO>> CreateStudent(
+            StudentRequestDTO studentRequest)
+        {
+            var student = new CollegeAdministrationAPI.Models.Student
+            {
+                StudentName = studentRequest.StudentName,
+                Email = studentRequest.Email,
+                DateOfBirth = studentRequest.DateOfBirth,
+                DepartmentId = studentRequest.DepartmentId
+            };
+
+            var createdStudent = await studentService.Create(student);
+
+            var responseDTO = new StudentResponseDTO
+            {
+                StudentId = createdStudent.StudentId,
+                StudentName = createdStudent.StudentName,
+                Email = createdStudent.Email,
+                DateOfBirth = createdStudent.DateOfBirth,
+                DepartmentId = createdStudent.DepartmentId
+            };
+
+            logger.LogInformation(
+                "Created student with ID: {StudentId}",
+                createdStudent.StudentId);
+
+            return CreatedAtAction(
+                nameof(GetStudentById),
+                new { id = createdStudent.StudentId },
+                responseDTO);
+        }
+
+
+        [HttpPut("UpdateStudent/{id:int}")]
+        public async Task<IActionResult> UpdateStudent(
+            int id, StudentRequestDTO studentRequest)
+        {
+            var student = new CollegeAdministrationAPI.Models.Student
+            {
+                StudentName = studentRequest.StudentName,
+                Email = studentRequest.Email,
+                DateOfBirth = studentRequest.DateOfBirth,
+                DepartmentId = studentRequest.DepartmentId
+            };
+
+            var updated = await studentService.Update(id, student);
+
+            if (!updated)
+            {
+                logger.LogWarning(
+                    "Student with ID {StudentId} not found for update", id);
+
+                return NotFound("Student not found");
+            }
+
+            logger.LogInformation("Updated student with ID: {StudentId}", id);
+
+            return NoContent();
+        }
+
+
+        [HttpDelete("DeleteStudent/{id:int}")]
+        public async Task<IActionResult> DeleteStudent(int id)
+        {
+            var deleted = await studentService.Delete(id);
+
+            if (!deleted)
+            {
+                logger.LogWarning(
+                    "Student with ID {StudentId} not found for deletion", id);
+
+                return NotFound("Student not found");
+            }
+
+            logger.LogInformation("Deleted student with ID: {StudentId}", id);
+
+            return NoContent();
+        }
+
+
     }
 }
