@@ -1,0 +1,52 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | College Administration</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body class="auth-page">
+    <main class="auth-container">
+        <section class="auth-brand">
+            <div class="brand-logo">🎓</div>
+            <h1>College Administration</h1>
+            <p>Manage students, departments, faculty and courses in one place.</p>
+            <div class="brand-features">
+                <p>✓ Secure login with JWT authentication</p>
+                <p>✓ Centralized academic records</p>
+                <p>✓ Easy access to college data</p>
+            </div>
+        </section>
+
+        <section class="auth-card">
+            <h2>Welcome Back!</h2>
+            <p class="muted">Sign in to access your dashboard.</p>
+
+            <form id="loginForm">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Enter your password" required>
+
+                <p id="message" class="form-message" role="status"></p>
+
+                <button type="submit" class="primary-button">
+                    Sign In
+                </button>
+            </form>
+
+            <p class="auth-footer">
+                Don't have an account?
+                <a href="register.html">Create an account</a>
+            </p>
+        </section>
+    </main>
+</body>
+</html>
