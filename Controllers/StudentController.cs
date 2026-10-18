@@ -1,11 +1,13 @@
 ﻿
 using CollegeAdministrationAPI.DTO.Student;
-using StudentModel = CollegeAdministrationAPI.Models.Student;
 using CollegeAdministrationAPI.Services.Student;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using StudentModel = CollegeAdministrationAPI.Models.Student;
 
 namespace CollegeAdministrationAPI.Controllers
 {
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class StudentController : ControllerBase

@@ -1,11 +1,13 @@
 ﻿
-using Microsoft.AspNetCore.Mvc;
-using CollegeAdministrationAPI.Models;
 using CollegeAdministrationAPI.DTO.Department;
+using CollegeAdministrationAPI.Models;
 using CollegeAdministrationAPI.Services.Department;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 
 namespace CollegeAdministrationAPI.Controllers
 {
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class DepartmentController : ControllerBase

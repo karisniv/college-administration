@@ -1,11 +1,13 @@
 ﻿
 using CollegeAdministrationAPI.DTO.Faculty;
 using CollegeAdministrationAPI.Services.Faculty;
-using FacultyModel = CollegeAdministrationAPI.Models.Faculty;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using FacultyModel = CollegeAdministrationAPI.Models.Faculty;
 
 namespace CollegeAdministrationAPI.Controllers
 {
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class FacultyController : ControllerBase

@@ -1,9 +1,11 @@
 ﻿
-using Microsoft.AspNetCore.Mvc;
 using CollegeAdministrationAPI.Queries.Student;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 
 namespace CollegeAdministrationAPI.Controllers.Queries
 {
+    [Authorize]
     [ApiController]
     [Route("api/[controller]")]
     public class StudentDepartmentController : ControllerBase

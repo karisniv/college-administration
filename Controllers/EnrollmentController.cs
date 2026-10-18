@@ -1,11 +1,13 @@
 ﻿
-using Microsoft.AspNetCore.Mvc;
 using CollegeAdministrationAPI.DTO.Enrollment;
 using CollegeAdministrationAPI.Services.Enrollment;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using EnrollmentModel = CollegeAdministrationAPI.Models.Enrollment;
 
 namespace CollegeAdministrationAPI.Controllers
 {
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class EnrollmentController : ControllerBase

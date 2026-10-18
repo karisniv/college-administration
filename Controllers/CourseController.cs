@@ -1,11 +1,13 @@
 ﻿
-using Microsoft.AspNetCore.Mvc;
 using CollegeAdministrationAPI.DTO.Course;
 using CollegeAdministrationAPI.Services.Course;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using CourseModel = CollegeAdministrationAPI.Models.Course;
 
 namespace CollegeAdministrationAPI.Controllers
 {
+    [Authorize]
     [Route("api/[controller]")]
     [ApiController]
     public class CourseController : ControllerBase

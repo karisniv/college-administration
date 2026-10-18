@@ -1,19 +1,24 @@
 
-using Microsoft.EntityFrameworkCore;
 using CollegeAdministrationAPI.Data;
-using CollegeAdministrationAPI.Repositories.Department;
-using CollegeAdministrationAPI.Services.Department;
-using CollegeAdministrationAPI.Repositories.Student;
-using CollegeAdministrationAPI.Services.Student;
-using CollegeAdministrationAPI.Repositories.Faculty;
-using CollegeAdministrationAPI.Services.Faculty;
-using CollegeAdministrationAPI.Repositories.Course;
-using CollegeAdministrationAPI.Services.Course;
-using CollegeAdministrationAPI.Repositories.Enrollment;
-using CollegeAdministrationAPI.Services.Enrollment;
-using CollegeAdministrationAPI.Queries.Student;
+using CollegeAdministrationAPI.Queries.Course;
 using CollegeAdministrationAPI.Queries.Department;
+using CollegeAdministrationAPI.Queries.Student;
+using CollegeAdministrationAPI.Repositories.Course;
+using CollegeAdministrationAPI.Repositories.Department;
+using CollegeAdministrationAPI.Repositories.Enrollment;
+using CollegeAdministrationAPI.Repositories.Faculty;
+using CollegeAdministrationAPI.Repositories.Student;
+using CollegeAdministrationAPI.Services.Course;
+using CollegeAdministrationAPI.Services.Department;
+using CollegeAdministrationAPI.Services.Enrollment;
+using CollegeAdministrationAPI.Services.Faculty;
+using CollegeAdministrationAPI.Services.Student;
+using CollegeAdministrationAPI.Services.Auth;
+using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
+using System.Text;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -41,6 +46,47 @@ builder.Services.AddScoped<IEnrollmentService, EnrollmentService>();
 
 builder.Services.AddScoped<StudentDepartmentQuery>();
 builder.Services.AddScoped<DepartmentStudentCountQuery>();
+builder.Services.AddScoped<CourseEnrollmentQuery>();
+
+builder.Services.AddScoped<
+    Microsoft.AspNetCore.Identity.IPasswordHasher<
+        CollegeAdministrationAPI.Models.AppUser>,
+    Microsoft.AspNetCore.Identity.PasswordHasher<
+        CollegeAdministrationAPI.Models.AppUser>>();
+
+builder.Services.AddScoped<IAuthService, AuthService>();
+
+var jwtKey = builder.Configuration["Jwt:SigningKey"];
+
+if (string.IsNullOrWhiteSpace(jwtKey) ||
+    Encoding.UTF8.GetByteCount(jwtKey) < 32)
+{
+    throw new InvalidOperationException(
+        "Configure Jwt:SigningKey with a secret of at least 32 bytes.");
+}
+
+builder.Services
+    .AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+    .AddJwtBearer(options =>
+    {
+        options.TokenValidationParameters =
+            new TokenValidationParameters
+            {
+                ValidateIssuer = true,
+                ValidIssuer = builder.Configuration["Jwt:Issuer"],
+
+                ValidateAudience = true,
+                ValidAudience = builder.Configuration["Jwt:Audience"],
+
+                ValidateLifetime = true,
+
+                ValidateIssuerSigningKey = true,
+                IssuerSigningKey = new SymmetricSecurityKey(
+                    Encoding.UTF8.GetBytes(jwtKey)),
+
+                ClockSkew = TimeSpan.Zero
+            };
+    });
 
 var app = builder.Build();
 
@@ -51,7 +97,10 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.UseAuthentication();  
 app.UseAuthorization();
+
 app.MapControllers();
 
 app.Run();
