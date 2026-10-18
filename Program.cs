@@ -9,6 +9,8 @@ using CollegeAdministrationAPI.Repositories.Faculty;
 using CollegeAdministrationAPI.Services.Faculty;
 using CollegeAdministrationAPI.Repositories.Course;
 using CollegeAdministrationAPI.Services.Course;
+using CollegeAdministrationAPI.Repositories.Enrollment;
+using CollegeAdministrationAPI.Services.Enrollment;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -31,6 +33,9 @@ builder.Services.AddScoped<IFacultyService, FacultyService>();
 
 builder.Services.AddScoped<ICourseRepository, CourseRepository>();
 builder.Services.AddScoped<ICourseService, CourseService>();
+
+builder.Services.AddScoped<IEnrollmentRepository, EnrollmentRepository>();
+builder.Services.AddScoped<IEnrollmentService, EnrollmentService>();
 
 var app = builder.Build();
 
