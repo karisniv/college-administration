@@ -1,0 +1,18 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Test results
+TestResults/
+*.trx
+
+# Database files
+*.db
+
+# Environment files
+.env
