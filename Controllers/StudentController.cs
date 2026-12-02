@@ -3,6 +3,7 @@ using CollegeAdministrationAPI.DTO.Student;
 using CollegeAdministrationAPI.Services.Student;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Logging;
 using StudentModel = CollegeAdministrationAPI.Models.Student;
 
 namespace CollegeAdministrationAPI.Controllers

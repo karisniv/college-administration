@@ -16,12 +16,16 @@ namespace CollegeAdministrationAPI.Repositories.Enrollment
 
         public async Task<IEnumerable<EnrollmentModel>> GetAllAsync()
         {
-            return await _context.Enrollments.ToListAsync();
+            return await _context.Enrollments
+    .Include(e => e.Student)
+    .ToListAsync();
         }
 
         public async Task<EnrollmentModel?> GetByIdAsync(int id)
         {
-            return await _context.Enrollments.FindAsync(id);
+            return await _context.Enrollments
+        .Include(e => e.Student)
+         .FirstOrDefaultAsync(e => e.EnrollmentId == id);
         }
 
         public async Task<EnrollmentModel> CreateAsync(EnrollmentModel enrollment)
@@ -33,8 +37,21 @@ namespace CollegeAdministrationAPI.Repositories.Enrollment
 
         public async Task<bool> UpdateAsync(EnrollmentModel enrollment)
         {
-            _context.Enrollments.Update(enrollment);
+            var existingEnrollment = await _context.Enrollments
+                .FirstOrDefaultAsync(e => e.EnrollmentId == enrollment.EnrollmentId);
+
+            if (existingEnrollment == null)
+            {
+                return false;
+            }
+
+            existingEnrollment.StudentId = enrollment.StudentId;
+            existingEnrollment.CourseId = enrollment.CourseId;
+            existingEnrollment.EnrollmentDate = enrollment.EnrollmentDate;
+            existingEnrollment.Status = enrollment.Status;
+
             await _context.SaveChangesAsync();
+
             return true;
         }
 

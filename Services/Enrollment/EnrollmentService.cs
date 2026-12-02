@@ -35,7 +35,7 @@ namespace CollegeAdministrationAPI.Services.Enrollment
 
             if (existingEnrollment == null)
                 return false;
-
+           // existingEnrollment.StudentName = enrollment.StudentName;
             existingEnrollment.StudentId = enrollment.StudentId;
             existingEnrollment.CourseId = enrollment.CourseId;
             existingEnrollment.EnrollmentDate = enrollment.EnrollmentDate;

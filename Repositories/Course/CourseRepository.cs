@@ -33,8 +33,21 @@ namespace CollegeAdministrationAPI.Repositories.Course
 
         public async Task<bool> UpdateAsync(CourseModel course)
         {
-            _context.Courses.Update(course);
+            var existingCourse = await _context.Courses
+                .FirstOrDefaultAsync(c => c.CourseId == course.CourseId);
+
+            if (existingCourse == null)
+            {
+                return false;
+            }
+
+            existingCourse.CourseName = course.CourseName;
+            existingCourse.CourseCode = course.CourseCode;
+            existingCourse.Credits = course.Credits;
+            existingCourse.DepartmentId = course.DepartmentId;
+
             await _context.SaveChangesAsync();
+
             return true;
         }
 

@@ -1,6 +1,7 @@
 ﻿
-using Microsoft.EntityFrameworkCore;
 using CollegeAdministrationAPI.Data;
+using CollegeAdministrationAPI.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace CollegeAdministrationAPI.Queries.Department
 
@@ -29,5 +30,24 @@ namespace CollegeAdministrationAPI.Queries.Department
 
             return result;
         }
+        //        from d in Departments
+        //select new
+        //{
+        //    DepartmentId = d.DepartmentId,
+        //    DepartmentName = d.DepartmentName,
+        //    StudentCount = Students.Count(
+        //        s => s.DepartmentId == d.DepartmentId
+        //    )
+        //}
+
+
+//        from d in Departments
+//orderby Students.Count(s => s.DepartmentId == d.DepartmentId) descending
+//select new
+//{
+//    d.DepartmentName,
+//    StudentCount = Students.Count(
+//        s => s.DepartmentId == d.DepartmentId)
+//}
     }
 }

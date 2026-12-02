@@ -131,9 +131,7 @@ namespace CollegeAdministrationAPI.Services.Auth
 
             return new AuthResponseDTO
             {
-                UserId = user.UserId,
-                Username = user.Username,
-                Email = user.Email,
+                
                 Token = new JwtSecurityTokenHandler()
                     .WriteToken(token)
             };

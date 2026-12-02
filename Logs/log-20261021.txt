@@ -1,0 +1,831 @@
+2026-10-21 09:44:22.699 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 09:44:23.014 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 09:44:23.036 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 09:44:23.165 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 09:44:23.195 +05:30 [INF] Hosting environment: Development
+2026-10-21 09:44:23.199 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 09:44:49.968 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/ - null null
+2026-10-21 09:44:50.134 +05:30 [INF] The file /index.html was not modified
+2026-10-21 09:44:50.141 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/index.html - 304 null text/html 180.2823ms
+2026-10-21 09:44:50.152 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/style.css - null null
+2026-10-21 09:44:50.152 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 09:44:50.159 +05:30 [INF] The file /style.css was not modified
+2026-10-21 09:44:50.160 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/style.css - 304 null text/css 8.3068ms
+2026-10-21 09:44:50.163 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/app.js - null null
+2026-10-21 09:44:50.169 +05:30 [INF] The file /app.js was not modified
+2026-10-21 09:44:50.169 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 09:44:50.170 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 17.5142ms
+2026-10-21 09:44:50.170 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/app.js - 304 null text/javascript 7.5195ms
+2026-10-21 09:44:50.249 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 79.2678ms
+2026-10-21 09:44:50.618 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/favicon.ico - null null
+2026-10-21 09:44:50.686 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/favicon.ico - 404 0 null 68.1962ms
+2026-10-21 09:44:50.690 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7010/favicon.ico, Response status code: 404
+2026-10-21 09:44:53.325 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 09:44:53.335 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 9.3698ms
+2026-10-21 09:44:53.337 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 09:44:53.348 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 10.9533ms
+2026-10-21 09:44:55.351 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 09:44:55.361 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 09:44:55.570 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 09:44:55.593 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 09:44:55.595 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 244.6702ms
+2026-10-21 09:44:55.598 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 09:44:55.598 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 09:44:55.598 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 09:44:55.602 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 4.1532ms
+2026-10-21 09:44:55.604 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 09:44:55.604 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 09:44:55.605 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 09:44:55.612 +05:30 [INF] Sending file with download name ''.
+2026-10-21 09:44:55.614 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 09:44:55.615 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 16.7378ms
+2026-10-21 09:44:55.616 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 10.854ms
+2026-10-21 09:44:55.627 +05:30 [INF] Sending file with download name ''.
+2026-10-21 09:44:55.629 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 09:44:55.630 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 31.9457ms
+2026-10-21 09:44:55.977 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 09:44:55.981 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 09:44:56.020 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 09:44:56.024 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 46.3244ms
+2026-10-21 09:46:03.215 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7010/api/Auth/login - application/json 71
+2026-10-21 09:46:03.219 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI)'
+2026-10-21 09:46:03.270 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CollegeAdministrationAPI.DTO.Auth.LoginRequestDTO) on controller CollegeAdministrationAPI.Controllers.AuthController (CollegeAdministrationAPI).
+2026-10-21 09:46:05.221 +05:30 [INF] Executed DbCommand (57ms) [Parameters=[@ToLower='?' (Size = 150)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[Email], [a].[PasswordHash], [a].[Username]
+FROM [AppUsers] AS [a]
+WHERE LOWER([a].[Email]) = @ToLower
+2026-10-21 09:46:05.441 +05:30 [INF] User login successful.
+2026-10-21 09:46:05.447 +05:30 [INF] Executing ContentResult with HTTP Response ContentType of text/plain
+2026-10-21 09:46:05.455 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI) in 2177.8405ms
+2026-10-21 09:46:05.456 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI)'
+2026-10-21 09:46:05.465 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7010/api/Auth/login - 200 520 text/plain 2249.1986ms
+2026-10-21 09:48:00.499 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Course - null null
+2026-10-21 09:48:00.568 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI)'
+2026-10-21 09:48:00.585 +05:30 [INF] Route matched with {action = "GetAllCourses", controller = "Course"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO]]] GetAllCourses() on controller CollegeAdministrationAPI.Controllers.CourseController (CollegeAdministrationAPI).
+2026-10-21 09:48:00.591 +05:30 [INF] Fetching all courses
+2026-10-21 09:48:00.635 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CourseId], [c].[CourseCode], [c].[CourseName], [c].[Credits], [c].[DepartmentId]
+FROM [Courses] AS [c]
+2026-10-21 09:48:00.687 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Course, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 09:48:00.695 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI) in 107.9929ms
+2026-10-21 09:48:00.696 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI)'
+2026-10-21 09:48:00.697 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Course - 200 null application/json; charset=utf-8 198.5288ms
+2026-10-21 09:50:14.109 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 09:50:14.299 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 09:50:14.300 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 09:50:14.336 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 09:50:14.336 +05:30 [INF] Hosting environment: Development
+2026-10-21 09:50:14.337 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 09:50:20.135 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 09:50:20.135 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 09:50:20.165 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 45.4712ms
+2026-10-21 09:50:20.205 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 86.6227ms
+2026-10-21 09:50:21.965 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 09:50:22.158 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 09:50:22.340 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 09:50:22.363 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 09:50:22.367 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 402.0633ms
+2026-10-21 09:50:22.369 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 09:50:22.369 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 09:50:22.369 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 09:50:22.374 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 09:50:22.374 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 09:50:22.378 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 9.0508ms
+2026-10-21 09:50:22.381 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 09:50:22.383 +05:30 [INF] Sending file with download name ''.
+2026-10-21 09:50:22.384 +05:30 [INF] Sending file with download name ''.
+2026-10-21 09:50:22.408 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 09:50:22.408 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 09:50:22.410 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 41.8308ms
+2026-10-21 09:50:22.410 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 41.0069ms
+2026-10-21 09:50:22.409 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.0231ms
+2026-10-21 09:50:22.492 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 09:50:22.497 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 09:50:22.533 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 09:50:22.536 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 44.4628ms
+2026-10-21 09:50:36.459 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Course/1 - null null
+2026-10-21 09:50:36.467 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetCourseById (CollegeAdministrationAPI)'
+2026-10-21 09:50:36.551 +05:30 [INF] Route matched with {action = "GetCourseById", controller = "Course"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO]] GetCourseById(Int32) on controller CollegeAdministrationAPI.Controllers.CourseController (CollegeAdministrationAPI).
+2026-10-21 09:50:38.734 +05:30 [INF] Executed DbCommand (84ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[CourseId], [c].[CourseCode], [c].[CourseName], [c].[Credits], [c].[DepartmentId]
+FROM [Courses] AS [c]
+WHERE [c].[CourseId] = @p
+2026-10-21 09:50:38.834 +05:30 [INF] Executing OkObjectResult, writing value of type 'CollegeAdministrationAPI.DTO.Course.CourseResponseDTO'.
+2026-10-21 09:50:38.847 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.CourseController.GetCourseById (CollegeAdministrationAPI) in 2288.6014ms
+2026-10-21 09:50:38.848 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetCourseById (CollegeAdministrationAPI)'
+2026-10-21 09:50:38.855 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Course/1 - 200 null application/json; charset=utf-8 2396.2997ms
+2026-10-21 09:54:19.115 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 09:54:19.432 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 09:54:19.434 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 09:54:19.480 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 09:54:19.481 +05:30 [INF] Hosting environment: Development
+2026-10-21 09:54:19.482 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 09:54:27.445 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 09:54:27.445 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 09:54:27.474 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 46.393ms
+2026-10-21 09:54:27.516 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 88.7884ms
+2026-10-21 09:54:28.935 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 09:54:29.082 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 404 null null 147.137ms
+2026-10-21 09:54:29.086 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7010/scalar/v1, Response status code: 404
+2026-10-21 09:54:29.441 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 09:54:29.455 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 404 null null 13.7808ms
+2026-10-21 09:54:29.458 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7010/scalar/v1, Response status code: 404
+2026-10-21 09:54:31.242 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 09:54:31.251 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 404 null null 9.2798ms
+2026-10-21 09:54:31.254 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7010/scalar/v1, Response status code: 404
+2026-10-21 09:54:32.072 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 09:54:32.077 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 404 null null 5.0961ms
+2026-10-21 09:54:32.081 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7010/scalar/v1, Response status code: 404
+2026-10-21 09:54:57.153 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 09:54:57.370 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 09:54:57.372 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 09:54:57.407 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 09:54:57.408 +05:30 [INF] Hosting environment: Development
+2026-10-21 09:54:57.409 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 09:55:01.381 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 09:55:01.580 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 09:55:01.751 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 09:55:01.769 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 09:55:01.775 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 404.4942ms
+2026-10-21 09:55:01.777 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 09:55:01.777 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 09:55:01.777 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 09:55:01.784 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 09:55:01.777 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 09:55:01.792 +05:30 [INF] Sending file with download name ''.
+2026-10-21 09:55:01.793 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 09:55:01.796 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 19.1265ms
+2026-10-21 09:55:01.797 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 09:55:01.799 +05:30 [INF] Sending file with download name ''.
+2026-10-21 09:55:01.801 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 24.0253ms
+2026-10-21 09:55:01.802 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 09:55:01.804 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 27.2943ms
+2026-10-21 09:55:01.833 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 55.7544ms
+2026-10-21 09:55:01.894 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 09:55:01.896 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 09:55:01.929 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 09:55:01.934 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 40.6003ms
+2026-10-21 09:55:02.153 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/favicon.svg - null null
+2026-10-21 09:55:02.157 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-10-21 09:55:02.160 +05:30 [INF] Sending file with download name ''.
+2026-10-21 09:55:02.161 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2026-10-21 09:55:02.162 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/favicon.svg - 304 null null 8.6691ms
+2026-10-21 10:05:10.025 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 10:05:10.219 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 10:05:10.220 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 10:05:10.255 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 10:05:10.256 +05:30 [INF] Hosting environment: Development
+2026-10-21 10:05:10.257 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 10:05:18.159 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 10:05:18.330 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 10:05:18.561 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 10:05:18.587 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 10:05:18.595 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 10:05:18.595 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 10:05:18.595 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 10:05:18.597 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 445.1487ms
+2026-10-21 10:05:18.610 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 10:05:18.595 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 10:05:18.618 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 23.1396ms
+2026-10-21 10:05:18.621 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 10:05:18.637 +05:30 [INF] Sending file with download name ''.
+2026-10-21 10:05:18.637 +05:30 [INF] Sending file with download name ''.
+2026-10-21 10:05:18.640 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 10:05:18.640 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 10:05:18.641 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 46.5992ms
+2026-10-21 10:05:18.642 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 46.4164ms
+2026-10-21 10:05:18.654 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.9665ms
+2026-10-21 10:05:18.718 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 10:05:18.721 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 10:05:18.769 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 10:05:18.772 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 53.7637ms
+2026-10-21 10:18:29.969 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 10:18:30.213 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 10:18:30.217 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 10:18:30.277 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 10:18:30.279 +05:30 [INF] Hosting environment: Development
+2026-10-21 10:18:30.280 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 10:18:35.059 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 10:18:35.280 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 10:18:35.496 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 10:18:35.514 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 10:18:35.521 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 471.096ms
+2026-10-21 10:18:35.521 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 10:18:35.521 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 10:18:35.521 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 10:18:35.530 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 10:18:35.530 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 10:18:35.538 +05:30 [INF] Sending file with download name ''.
+2026-10-21 10:18:35.540 +05:30 [INF] Sending file with download name ''.
+2026-10-21 10:18:35.564 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 10:18:35.564 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 10:18:35.565 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 44.1326ms
+2026-10-21 10:18:35.566 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 45.216ms
+2026-10-21 10:18:35.567 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 46.6616ms
+2026-10-21 10:18:35.570 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 10:18:35.611 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.7574ms
+2026-10-21 10:18:35.958 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 10:18:35.964 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 10:18:35.998 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 10:18:36.000 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 41.9459ms
+2026-10-21 10:21:36.504 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 10:21:36.729 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 10:21:36.731 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 10:21:36.765 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 10:21:36.766 +05:30 [INF] Hosting environment: Development
+2026-10-21 10:21:36.767 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 10:21:43.299 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 10:21:43.508 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 10:21:43.676 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 10:21:43.697 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 10:21:43.703 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 417.8883ms
+2026-10-21 10:21:43.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 10:21:43.709 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 10:21:43.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 10:21:43.715 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 10:21:43.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 10:21:43.742 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 10:21:43.779 +05:30 [INF] Sending file with download name ''.
+2026-10-21 10:21:43.781 +05:30 [INF] Sending file with download name ''.
+2026-10-21 10:21:43.806 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 10:21:43.806 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 10:21:43.810 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 101.2722ms
+2026-10-21 10:21:43.813 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 104.6307ms
+2026-10-21 10:21:43.815 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 106.1533ms
+2026-10-21 10:21:43.839 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 130.3494ms
+2026-10-21 10:21:44.190 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 10:21:44.197 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 10:21:44.232 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 10:21:44.235 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 45.0365ms
+2026-10-21 10:25:09.627 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 10:25:09.922 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 10:25:09.924 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 10:25:09.963 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 10:25:09.964 +05:30 [INF] Hosting environment: Development
+2026-10-21 10:25:09.966 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 10:25:17.900 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 10:25:18.152 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 10:25:18.382 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 10:25:18.400 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 10:25:18.407 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 10:25:18.407 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 10:25:18.407 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 10:25:18.417 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 10:25:18.417 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 10:25:18.407 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 10:25:18.413 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 522.6396ms
+2026-10-21 10:25:18.427 +05:30 [INF] Sending file with download name ''.
+2026-10-21 10:25:18.428 +05:30 [INF] Sending file with download name ''.
+2026-10-21 10:25:18.450 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 42.5587ms
+2026-10-21 10:25:18.450 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 10:25:18.450 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 10:25:18.455 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 48.1015ms
+2026-10-21 10:25:18.456 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 48.9554ms
+2026-10-21 10:25:18.483 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 76.7715ms
+2026-10-21 10:25:18.559 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 10:25:18.566 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 10:25:18.608 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 10:25:18.612 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 53.191ms
+2026-10-21 11:10:11.588 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 11:10:12.006 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 11:10:12.009 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 11:10:12.072 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 11:10:12.073 +05:30 [INF] Hosting environment: Development
+2026-10-21 11:10:12.074 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 11:10:18.576 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 11:10:18.738 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 11:10:18.920 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 11:10:18.937 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 11:10:18.943 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 374.1768ms
+2026-10-21 11:10:18.946 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 11:10:18.946 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 11:10:18.946 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 11:10:18.953 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 11:10:18.953 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 11:10:18.990 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 11:10:18.991 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 44.8321ms
+2026-10-21 11:10:18.997 +05:30 [INF] Sending file with download name ''.
+2026-10-21 11:10:18.992 +05:30 [INF] Sending file with download name ''.
+2026-10-21 11:10:19.001 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 11:10:19.001 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 11:10:19.004 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 58.257ms
+2026-10-21 11:10:19.005 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 59.4781ms
+2026-10-21 11:10:19.032 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.8947ms
+2026-10-21 11:10:19.110 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 11:10:19.118 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 11:10:19.150 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 11:10:19.152 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 41.9713ms
+2026-10-21 11:15:21.082 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 11:15:21.340 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 11:15:21.342 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 11:15:21.400 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 11:15:21.402 +05:30 [INF] Hosting environment: Development
+2026-10-21 11:15:21.403 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 11:15:28.054 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 11:15:28.296 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 11:15:28.518 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 11:15:28.541 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 11:15:28.549 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 11:15:28.549 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 11:15:28.549 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 11:15:28.556 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 11:15:28.550 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 514.0518ms
+2026-10-21 11:15:28.556 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 11:15:28.593 +05:30 [INF] Sending file with download name ''.
+2026-10-21 11:15:28.600 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 11:15:28.602 +05:30 [INF] Sending file with download name ''.
+2026-10-21 11:15:28.602 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 52.7007ms
+2026-10-21 11:15:28.606 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 11:15:28.607 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 58.1391ms
+2026-10-21 11:15:28.609 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 60.5891ms
+2026-10-21 11:15:28.609 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 11:15:28.660 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.1049ms
+2026-10-21 11:15:28.726 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 11:15:28.731 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 11:15:28.778 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 11:15:28.782 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 56.1159ms
+2026-10-21 11:16:07.440 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 11:16:07.738 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 11:16:07.740 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 11:16:07.777 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 11:16:07.779 +05:30 [INF] Hosting environment: Development
+2026-10-21 11:16:07.779 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 11:16:16.505 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 11:16:16.677 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 11:16:16.862 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 11:16:16.882 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 11:16:16.889 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 392.9099ms
+2026-10-21 11:16:16.891 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 11:16:16.890 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 11:16:16.890 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 11:16:16.899 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 11:16:16.890 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 11:16:16.906 +05:30 [INF] Sending file with download name ''.
+2026-10-21 11:16:16.907 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 11:16:16.910 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 11:16:16.913 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 22.1473ms
+2026-10-21 11:16:16.914 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 23.5981ms
+2026-10-21 11:16:16.915 +05:30 [INF] Sending file with download name ''.
+2026-10-21 11:16:16.921 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 11:16:16.922 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 31.7753ms
+2026-10-21 11:16:16.936 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.6209ms
+2026-10-21 11:16:17.018 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 11:16:17.021 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 11:16:17.060 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 11:16:17.063 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 44.9869ms
+2026-10-21 11:22:15.093 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/DepartmentQuery/student-count - null null
+2026-10-21 11:22:15.103 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-10-21 11:22:15.108 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-10-21 11:22:15.109 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/DepartmentQuery/student-count - 401 0 null 16.1164ms
+2026-10-21 11:24:44.291 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7010/api/Auth/login - application/json 71
+2026-10-21 11:24:44.295 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI)'
+2026-10-21 11:24:44.350 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CollegeAdministrationAPI.DTO.Auth.LoginRequestDTO) on controller CollegeAdministrationAPI.Controllers.AuthController (CollegeAdministrationAPI).
+2026-10-21 11:24:45.985 +05:30 [INF] Executed DbCommand (57ms) [Parameters=[@ToLower='?' (Size = 150)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[Email], [a].[PasswordHash], [a].[Username]
+FROM [AppUsers] AS [a]
+WHERE LOWER([a].[Email]) = @ToLower
+2026-10-21 11:24:46.180 +05:30 [INF] User login successful.
+2026-10-21 11:24:46.186 +05:30 [INF] Executing ContentResult with HTTP Response ContentType of text/plain
+2026-10-21 11:24:46.192 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI) in 1836.617ms
+2026-10-21 11:24:46.193 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI)'
+2026-10-21 11:24:46.201 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7010/api/Auth/login - 200 520 text/plain 1910.0053ms
+2026-10-21 11:25:11.183 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/DepartmentQuery/student-count - null null
+2026-10-21 11:25:11.243 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.Queries.DepartmentQueryController.GetStudentCountByDepartment (CollegeAdministrationAPI)'
+2026-10-21 11:25:11.251 +05:30 [INF] Route matched with {action = "GetStudentCountByDepartment", controller = "DepartmentQuery"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStudentCountByDepartment() on controller CollegeAdministrationAPI.Controllers.Queries.DepartmentQueryController (CollegeAdministrationAPI).
+2026-10-21 11:25:11.322 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[DepartmentId], [d].[DepartmentName], (
+    SELECT COUNT(*)
+    FROM [Students] AS [s]
+    WHERE [s].[DepartmentId] = [d].[DepartmentId]) AS [StudentCount]
+FROM [Departments] AS [d]
+2026-10-21 11:25:11.331 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[<>f__AnonymousType9`3[[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 11:25:11.337 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.Queries.DepartmentQueryController.GetStudentCountByDepartment (CollegeAdministrationAPI) in 84.4384ms
+2026-10-21 11:25:11.338 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.Queries.DepartmentQueryController.GetStudentCountByDepartment (CollegeAdministrationAPI)'
+2026-10-21 11:25:11.339 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/DepartmentQuery/student-count - 200 null application/json; charset=utf-8 156.66ms
+2026-10-21 12:48:37.813 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 12:48:38.112 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 12:48:38.115 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 12:48:38.159 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 12:48:38.161 +05:30 [INF] Hosting environment: Development
+2026-10-21 12:48:38.162 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 12:48:44.415 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 12:48:44.415 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 12:48:44.482 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 84.4924ms
+2026-10-21 12:48:44.587 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 191.5752ms
+2026-10-21 12:48:45.931 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 12:48:46.280 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 12:48:46.817 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 12:48:46.863 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 12:48:46.870 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 12:48:46.875 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 12:48:46.888 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 12:48:46.870 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 12:48:46.870 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 12:48:46.884 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 952.8453ms
+2026-10-21 12:48:46.905 +05:30 [INF] Sending file with download name ''.
+2026-10-21 12:48:46.910 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 12:48:46.910 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 40.706ms
+2026-10-21 12:48:46.922 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.8249ms
+2026-10-21 12:48:46.926 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 12:48:46.942 +05:30 [INF] Sending file with download name ''.
+2026-10-21 12:48:46.960 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 89.7622ms
+2026-10-21 12:48:46.961 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 12:48:46.972 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 102.2442ms
+2026-10-21 12:48:47.114 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 12:48:47.119 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 12:48:47.215 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 12:48:47.223 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 108.3723ms
+2026-10-21 12:48:51.740 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 12:48:51.749 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 8.2185ms
+2026-10-21 12:48:51.755 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 12:48:51.771 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 15.4306ms
+2026-10-21 12:49:11.032 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7010/api/Auth/login - application/json 62
+2026-10-21 12:49:11.039 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI)'
+2026-10-21 12:49:11.151 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CollegeAdministrationAPI.DTO.Auth.LoginRequestDTO) on controller CollegeAdministrationAPI.Controllers.AuthController (CollegeAdministrationAPI).
+2026-10-21 12:49:14.938 +05:30 [INF] Executed DbCommand (144ms) [Parameters=[@ToLower='?' (Size = 150)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[Email], [a].[PasswordHash], [a].[Username]
+FROM [AppUsers] AS [a]
+WHERE LOWER([a].[Email]) = @ToLower
+2026-10-21 12:49:15.426 +05:30 [INF] User login successful.
+2026-10-21 12:49:15.436 +05:30 [INF] Executing ContentResult with HTTP Response ContentType of text/plain
+2026-10-21 12:49:15.453 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI) in 4289.6137ms
+2026-10-21 12:49:15.457 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI)'
+2026-10-21 12:49:15.470 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7010/api/Auth/login - 200 520 text/plain 4438.0172ms
+2026-10-21 12:49:15.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/dashboard.html - null null
+2026-10-21 12:49:15.516 +05:30 [INF] The file /dashboard.html was not modified
+2026-10-21 12:49:15.519 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/dashboard.html - 304 null text/html 46.3781ms
+2026-10-21 12:49:15.529 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 12:49:15.529 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 12:49:15.534 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 5.1798ms
+2026-10-21 12:49:15.571 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.6574ms
+2026-10-21 12:49:15.575 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Student/GetAllStudents - null null
+2026-10-21 12:49:15.575 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Course - null null
+2026-10-21 12:49:15.575 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Department/GetAllDepartments - null null
+2026-10-21 12:49:15.573 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Faculty/GetAllFaculty - null null
+2026-10-21 12:49:15.609 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 12:49:15.786 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI)'
+2026-10-21 12:49:15.786 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI)'
+2026-10-21 12:49:15.786 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI)'
+2026-10-21 12:49:15.786 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:49:15.786 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI)'
+2026-10-21 12:49:15.808 +05:30 [INF] Route matched with {action = "GetAllCourses", controller = "Course"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO]]] GetAllCourses() on controller CollegeAdministrationAPI.Controllers.CourseController (CollegeAdministrationAPI).
+2026-10-21 12:49:15.810 +05:30 [INF] Route matched with {action = "GetAllDepartments", controller = "Department"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Department.DepartmentResponseDTO]]] GetAllDepartments() on controller CollegeAdministrationAPI.Controllers.DepartmentController (CollegeAdministrationAPI).
+2026-10-21 12:49:15.812 +05:30 [INF] Route matched with {action = "GetAllStudents", controller = "Student"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Student.StudentResponseDTO]]] GetAllStudents() on controller CollegeAdministrationAPI.Controllers.StudentController (CollegeAdministrationAPI).
+2026-10-21 12:49:15.816 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:49:15.819 +05:30 [INF] Route matched with {action = "GetAllFaculty", controller = "Faculty"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Faculty.FacultyResponseDTO]]] GetAllFaculty() on controller CollegeAdministrationAPI.Controllers.FacultyController (CollegeAdministrationAPI).
+2026-10-21 12:49:15.820 +05:30 [INF] Fetching all courses
+2026-10-21 12:49:15.823 +05:30 [INF] GetAllStudents endpoint called
+2026-10-21 12:49:15.825 +05:30 [INF] GetAllDepartments endpoint called
+2026-10-21 12:49:15.825 +05:30 [INF] Fetching all enrollments
+2026-10-21 12:49:15.949 +05:30 [INF] Executed DbCommand (47ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[DepartmentId], [d].[DepartmentName], [d].[Description]
+FROM [Departments] AS [d]
+2026-10-21 12:49:15.953 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CourseId], [c].[CourseCode], [c].[CourseName], [c].[Credits], [c].[DepartmentId]
+FROM [Courses] AS [c]
+2026-10-21 12:49:15.965 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [f].[FacultyId], [f].[DepartmentId], [f].[Designation], [f].[Email], [f].[FacultyName]
+FROM [FacultyMembers] AS [f]
+2026-10-21 12:49:15.971 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[StudentId], [s].[DateOfBirth], [s].[DepartmentId], [s].[Email], [s].[StudentName]
+FROM [Students] AS [s]
+2026-10-21 12:49:16.003 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId]
+FROM [Enrollments] AS [e]
+2026-10-21 12:49:16.020 +05:30 [INF] Retrieved 2 departments
+2026-10-21 12:49:16.022 +05:30 [INF] Retrieved faculty records
+2026-10-21 12:49:16.042 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Department, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Department.DepartmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:16.042 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Faculty, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Faculty.FacultyResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:16.042 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Course, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:16.042 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:16.042 +05:30 [INF] Retrieved 1 students
+2026-10-21 12:49:16.055 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI) in 240.736ms
+2026-10-21 12:49:16.057 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Student, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Student.StudentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:16.057 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI) in 232.7771ms
+2026-10-21 12:49:16.059 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI) in 247.0643ms
+2026-10-21 12:49:16.061 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI)'
+2026-10-21 12:49:16.064 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 242.577ms
+2026-10-21 12:49:16.066 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI)'
+2026-10-21 12:49:16.067 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI) in 251.35ms
+2026-10-21 12:49:16.068 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI)'
+2026-10-21 12:49:16.071 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Department/GetAllDepartments - 200 null application/json; charset=utf-8 496.3603ms
+2026-10-21 12:49:16.073 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:49:16.076 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Faculty/GetAllFaculty - 200 null application/json; charset=utf-8 502.7173ms
+2026-10-21 12:49:16.077 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI)'
+2026-10-21 12:49:16.080 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Course - 200 null application/json; charset=utf-8 505.355ms
+2026-10-21 12:49:16.088 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 508.8895ms
+2026-10-21 12:49:16.096 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Student/GetAllStudents - 200 null application/json; charset=utf-8 521.6643ms
+2026-10-21 12:49:19.589 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Faculty/GetAllFaculty - null null
+2026-10-21 12:49:19.589 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Student/GetAllStudents - null null
+2026-10-21 12:49:19.590 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Department/GetAllDepartments - null null
+2026-10-21 12:49:19.590 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Course - null null
+2026-10-21 12:49:19.604 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI)'
+2026-10-21 12:49:19.604 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI)'
+2026-10-21 12:49:19.605 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI)'
+2026-10-21 12:49:19.608 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI)'
+2026-10-21 12:49:19.608 +05:30 [INF] Route matched with {action = "GetAllStudents", controller = "Student"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Student.StudentResponseDTO]]] GetAllStudents() on controller CollegeAdministrationAPI.Controllers.StudentController (CollegeAdministrationAPI).
+2026-10-21 12:49:19.610 +05:30 [INF] Route matched with {action = "GetAllFaculty", controller = "Faculty"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Faculty.FacultyResponseDTO]]] GetAllFaculty() on controller CollegeAdministrationAPI.Controllers.FacultyController (CollegeAdministrationAPI).
+2026-10-21 12:49:19.612 +05:30 [INF] Route matched with {action = "GetAllDepartments", controller = "Department"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Department.DepartmentResponseDTO]]] GetAllDepartments() on controller CollegeAdministrationAPI.Controllers.DepartmentController (CollegeAdministrationAPI).
+2026-10-21 12:49:19.615 +05:30 [INF] Route matched with {action = "GetAllCourses", controller = "Course"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO]]] GetAllCourses() on controller CollegeAdministrationAPI.Controllers.CourseController (CollegeAdministrationAPI).
+2026-10-21 12:49:19.621 +05:30 [INF] GetAllStudents endpoint called
+2026-10-21 12:49:19.628 +05:30 [INF] GetAllDepartments endpoint called
+2026-10-21 12:49:19.632 +05:30 [INF] Fetching all courses
+2026-10-21 12:49:19.817 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[DepartmentId], [d].[DepartmentName], [d].[Description]
+FROM [Departments] AS [d]
+2026-10-21 12:49:19.817 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [f].[FacultyId], [f].[DepartmentId], [f].[Designation], [f].[Email], [f].[FacultyName]
+FROM [FacultyMembers] AS [f]
+2026-10-21 12:49:19.817 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[StudentId], [s].[DateOfBirth], [s].[DepartmentId], [s].[Email], [s].[StudentName]
+FROM [Students] AS [s]
+2026-10-21 12:49:19.818 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CourseId], [c].[CourseCode], [c].[CourseName], [c].[Credits], [c].[DepartmentId]
+FROM [Courses] AS [c]
+2026-10-21 12:49:19.822 +05:30 [INF] Retrieved 2 departments
+2026-10-21 12:49:19.824 +05:30 [INF] Retrieved faculty records
+2026-10-21 12:49:19.828 +05:30 [INF] Retrieved 1 students
+2026-10-21 12:49:19.831 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Course, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:19.833 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Department, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Department.DepartmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:19.834 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Faculty, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Faculty.FacultyResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:19.836 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Student, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Student.StudentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:19.841 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI) in 210.4643ms
+2026-10-21 12:49:19.843 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI) in 216.6893ms
+2026-10-21 12:49:19.845 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI) in 222.3951ms
+2026-10-21 12:49:19.847 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI) in 228.2499ms
+2026-10-21 12:49:19.848 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI)'
+2026-10-21 12:49:19.850 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI)'
+2026-10-21 12:49:19.852 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI)'
+2026-10-21 12:49:19.855 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI)'
+2026-10-21 12:49:19.858 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Course - 200 null application/json; charset=utf-8 267.6831ms
+2026-10-21 12:49:19.859 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Department/GetAllDepartments - 200 null application/json; charset=utf-8 269.2457ms
+2026-10-21 12:49:19.860 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Faculty/GetAllFaculty - 200 null application/json; charset=utf-8 270.8852ms
+2026-10-21 12:49:19.862 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Student/GetAllStudents - 200 null application/json; charset=utf-8 272.4144ms
+2026-10-21 12:49:23.974 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Student/GetAllStudents - null null
+2026-10-21 12:49:23.977 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI)'
+2026-10-21 12:49:23.978 +05:30 [INF] Route matched with {action = "GetAllStudents", controller = "Student"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Student.StudentResponseDTO]]] GetAllStudents() on controller CollegeAdministrationAPI.Controllers.StudentController (CollegeAdministrationAPI).
+2026-10-21 12:49:23.990 +05:30 [INF] GetAllStudents endpoint called
+2026-10-21 12:49:23.995 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[StudentId], [s].[DateOfBirth], [s].[DepartmentId], [s].[Email], [s].[StudentName]
+FROM [Students] AS [s]
+2026-10-21 12:49:24.000 +05:30 [INF] Retrieved 1 students
+2026-10-21 12:49:24.002 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Student, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Student.StudentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:24.006 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI) in 25.5071ms
+2026-10-21 12:49:24.008 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.StudentController.GetAllStudents (CollegeAdministrationAPI)'
+2026-10-21 12:49:24.011 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Student/GetAllStudents - 200 null application/json; charset=utf-8 36.954ms
+2026-10-21 12:49:25.626 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Department/GetAllDepartments - null null
+2026-10-21 12:49:25.629 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI)'
+2026-10-21 12:49:25.630 +05:30 [INF] Route matched with {action = "GetAllDepartments", controller = "Department"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Department.DepartmentResponseDTO]]] GetAllDepartments() on controller CollegeAdministrationAPI.Controllers.DepartmentController (CollegeAdministrationAPI).
+2026-10-21 12:49:25.641 +05:30 [INF] GetAllDepartments endpoint called
+2026-10-21 12:49:25.646 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [d].[DepartmentId], [d].[DepartmentName], [d].[Description]
+FROM [Departments] AS [d]
+2026-10-21 12:49:25.651 +05:30 [INF] Retrieved 2 departments
+2026-10-21 12:49:25.654 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Department, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Department.DepartmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:25.656 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI) in 22.2038ms
+2026-10-21 12:49:25.658 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.DepartmentController.GetAllDepartments (CollegeAdministrationAPI)'
+2026-10-21 12:49:25.659 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Department/GetAllDepartments - 200 null application/json; charset=utf-8 33.6036ms
+2026-10-21 12:49:26.659 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Faculty/GetAllFaculty - null null
+2026-10-21 12:49:26.663 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI)'
+2026-10-21 12:49:26.666 +05:30 [INF] Route matched with {action = "GetAllFaculty", controller = "Faculty"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Faculty.FacultyResponseDTO]]] GetAllFaculty() on controller CollegeAdministrationAPI.Controllers.FacultyController (CollegeAdministrationAPI).
+2026-10-21 12:49:26.677 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [f].[FacultyId], [f].[DepartmentId], [f].[Designation], [f].[Email], [f].[FacultyName]
+FROM [FacultyMembers] AS [f]
+2026-10-21 12:49:26.679 +05:30 [INF] Retrieved faculty records
+2026-10-21 12:49:26.681 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Faculty, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Faculty.FacultyResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:26.684 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI) in 15.5853ms
+2026-10-21 12:49:26.687 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.FacultyController.GetAllFaculty (CollegeAdministrationAPI)'
+2026-10-21 12:49:26.689 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Faculty/GetAllFaculty - 200 null application/json; charset=utf-8 29.4536ms
+2026-10-21 12:49:27.702 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Course - null null
+2026-10-21 12:49:27.708 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI)'
+2026-10-21 12:49:27.711 +05:30 [INF] Route matched with {action = "GetAllCourses", controller = "Course"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO]]] GetAllCourses() on controller CollegeAdministrationAPI.Controllers.CourseController (CollegeAdministrationAPI).
+2026-10-21 12:49:27.721 +05:30 [INF] Fetching all courses
+2026-10-21 12:49:27.725 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CourseId], [c].[CourseCode], [c].[CourseName], [c].[Credits], [c].[DepartmentId]
+FROM [Courses] AS [c]
+2026-10-21 12:49:27.730 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Course, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Course.CourseResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:27.733 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI) in 17.8324ms
+2026-10-21 12:49:27.735 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.CourseController.GetAllCourses (CollegeAdministrationAPI)'
+2026-10-21 12:49:27.738 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Course - 200 null application/json; charset=utf-8 35.3585ms
+2026-10-21 12:49:28.690 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 12:49:28.693 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:49:28.694 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:49:28.697 +05:30 [INF] Fetching all enrollments
+2026-10-21 12:49:28.700 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId]
+FROM [Enrollments] AS [e]
+2026-10-21 12:49:28.705 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:49:28.708 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 11.5131ms
+2026-10-21 12:49:28.709 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:49:28.710 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 20.6682ms
+2026-10-21 12:49:59.450 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7010/api/Enrollment - application/json 79
+2026-10-21 12:49:59.458 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.CreateEnrollment (CollegeAdministrationAPI)'
+2026-10-21 12:49:59.476 +05:30 [INF] Route matched with {action = "CreateEnrollment", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]] CreateEnrollment(CollegeAdministrationAPI.DTO.Enrollment.EnrollmentRequestDTO) on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:49:59.830 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2), @p2='?' (Size = 20), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Enrollments] ([CourseId], [EnrollmentDate], [Status], [StudentId])
+OUTPUT INSERTED.[EnrollmentId]
+VALUES (@p0, @p1, @p2, @p3);
+2026-10-21 12:49:59.904 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO'.
+2026-10-21 12:49:59.965 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.CreateEnrollment (CollegeAdministrationAPI) in 485.3454ms
+2026-10-21 12:49:59.968 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.CreateEnrollment (CollegeAdministrationAPI)'
+2026-10-21 12:49:59.971 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7010/api/Enrollment - 201 null application/json; charset=utf-8 520.4255ms
+2026-10-21 12:49:59.976 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 12:49:59.983 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:49:59.985 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:49:59.989 +05:30 [INF] Fetching all enrollments
+2026-10-21 12:49:59.994 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId]
+FROM [Enrollments] AS [e]
+2026-10-21 12:49:59.999 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:50:00.003 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 15.1446ms
+2026-10-21 12:50:00.006 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:50:00.009 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 32.8056ms
+2026-10-21 12:50:13.467 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-10-21 12:50:13.473 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 5.3782ms
+2026-10-21 12:50:13.477 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7010/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-10-21 12:50:22.953 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 12:50:22.958 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:50:22.960 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:50:22.963 +05:30 [INF] Fetching all enrollments
+2026-10-21 12:50:22.967 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId]
+FROM [Enrollments] AS [e]
+2026-10-21 12:50:22.971 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:50:22.974 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 11.5352ms
+2026-10-21 12:50:22.980 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:50:22.984 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 31.259ms
+2026-10-21 12:50:54.449 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7010/api/Enrollment - application/json 76
+2026-10-21 12:50:54.453 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.CreateEnrollment (CollegeAdministrationAPI)'
+2026-10-21 12:50:54.455 +05:30 [INF] Route matched with {action = "CreateEnrollment", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]] CreateEnrollment(CollegeAdministrationAPI.DTO.Enrollment.EnrollmentRequestDTO) on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:50:54.476 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2), @p2='?' (Size = 20), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Enrollments] ([CourseId], [EnrollmentDate], [Status], [StudentId])
+OUTPUT INSERTED.[EnrollmentId]
+VALUES (@p0, @p1, @p2, @p3);
+2026-10-21 12:50:54.481 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO'.
+2026-10-21 12:50:54.485 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.CreateEnrollment (CollegeAdministrationAPI) in 26.1295ms
+2026-10-21 12:50:54.487 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.CreateEnrollment (CollegeAdministrationAPI)'
+2026-10-21 12:50:54.489 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7010/api/Enrollment - 201 null application/json; charset=utf-8 40.0325ms
+2026-10-21 12:50:54.492 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 12:50:54.498 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:50:54.499 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:50:54.501 +05:30 [INF] Fetching all enrollments
+2026-10-21 12:50:54.508 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId]
+FROM [Enrollments] AS [e]
+2026-10-21 12:50:54.511 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:50:54.513 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 11.9232ms
+2026-10-21 12:50:54.514 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:50:54.516 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 23.7561ms
+2026-10-21 12:54:11.519 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7010/api/Auth/login - application/json 71
+2026-10-21 12:54:11.523 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI)'
+2026-10-21 12:54:11.526 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(CollegeAdministrationAPI.DTO.Auth.LoginRequestDTO) on controller CollegeAdministrationAPI.Controllers.AuthController (CollegeAdministrationAPI).
+2026-10-21 12:54:11.543 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@ToLower='?' (Size = 150)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[UserId], [a].[Email], [a].[PasswordHash], [a].[Username]
+FROM [AppUsers] AS [a]
+WHERE LOWER([a].[Email]) = @ToLower
+2026-10-21 12:54:11.719 +05:30 [INF] User login successful.
+2026-10-21 12:54:11.721 +05:30 [INF] Executing ContentResult with HTTP Response ContentType of text/plain
+2026-10-21 12:54:11.721 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI) in 193.3928ms
+2026-10-21 12:54:11.723 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.AuthController.Login (CollegeAdministrationAPI)'
+2026-10-21 12:54:11.725 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7010/api/Auth/login - 200 520 text/plain 205.8434ms
+2026-10-21 12:54:35.471 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 12:54:35.480 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:54:35.482 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:54:35.485 +05:30 [INF] Fetching all enrollments
+2026-10-21 12:54:35.492 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId]
+FROM [Enrollments] AS [e]
+2026-10-21 12:54:35.503 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:54:35.506 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 21.2286ms
+2026-10-21 12:54:35.509 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:54:35.512 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 41.4855ms
+2026-10-21 12:56:23.107 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 12:56:23.457 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 12:56:23.459 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 12:56:23.515 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 12:56:23.517 +05:30 [INF] Hosting environment: Development
+2026-10-21 12:56:23.518 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 12:56:29.878 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 12:56:29.878 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 12:56:29.943 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 80.449ms
+2026-10-21 12:56:30.048 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 187.9317ms
+2026-10-21 12:56:34.668 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 12:56:35.036 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 12:56:35.487 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 12:56:35.523 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 12:56:35.532 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 865.0135ms
+2026-10-21 12:56:35.533 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 12:56:35.533 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 12:56:35.533 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 12:56:35.533 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 12:56:35.549 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 12:56:35.586 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 52.6551ms
+2026-10-21 12:56:35.586 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 12:56:35.627 +05:30 [INF] Sending file with download name ''.
+2026-10-21 12:56:35.627 +05:30 [INF] Sending file with download name ''.
+2026-10-21 12:56:35.630 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 96.6561ms
+2026-10-21 12:56:35.636 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 12:56:35.636 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 12:56:35.645 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 111.8191ms
+2026-10-21 12:56:35.647 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 113.8318ms
+2026-10-21 12:56:35.751 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 12:56:35.757 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 12:56:35.831 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 12:56:35.837 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 86.1476ms
+2026-10-21 12:56:59.787 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 12:56:59.976 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:57:00.071 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 12:57:00.406 +05:30 [INF] Fetching all enrollments
+2026-10-21 12:57:03.694 +05:30 [INF] Executed DbCommand (99ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId]
+FROM [Enrollments] AS [e]
+2026-10-21 12:57:03.962 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 12:57:03.997 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 3912.24ms
+2026-10-21 12:57:03.999 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 12:57:04.011 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 4223.289ms
+2026-10-21 13:18:50.849 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 13:18:51.361 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 13:18:51.365 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 13:18:51.438 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 13:18:51.441 +05:30 [INF] Hosting environment: Development
+2026-10-21 13:18:51.442 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 13:19:03.976 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 13:19:04.500 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 13:19:05.072 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 13:19:05.198 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 13:19:05.214 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 13:19:05.214 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 13:19:05.214 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 13:19:05.214 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 13:19:05.229 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 13:19:05.215 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 1260.6719ms
+2026-10-21 13:19:05.246 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 13:19:05.264 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 50.3021ms
+2026-10-21 13:19:05.271 +05:30 [INF] Sending file with download name ''.
+2026-10-21 13:19:05.278 +05:30 [INF] Sending file with download name ''.
+2026-10-21 13:19:05.299 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 13:19:05.299 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 13:19:05.303 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 89.1648ms
+2026-10-21 13:19:05.308 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 94.3372ms
+2026-10-21 13:19:05.366 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 151.2444ms
+2026-10-21 13:19:05.462 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 13:19:05.474 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 13:19:05.594 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 13:19:05.600 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 138.3384ms
+2026-10-21 13:19:35.086 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 13:19:35.289 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 13:19:35.393 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 13:19:35.771 +05:30 [INF] Fetching all enrollments
+2026-10-21 13:19:39.406 +05:30 [INF] Executed DbCommand (102ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId]
+FROM [Enrollments] AS [e]
+2026-10-21 13:19:39.690 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 13:19:39.726 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 4318.1376ms
+2026-10-21 13:19:39.730 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 13:19:39.749 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 4663.9278ms
+2026-10-21 13:22:49.271 +05:30 [INF] User profile is available. Using 'C:\Users\Kaar User\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-10-21 13:22:49.720 +05:30 [INF] Now listening on: https://localhost:7010
+2026-10-21 13:22:49.723 +05:30 [INF] Now listening on: http://localhost:5017
+2026-10-21 13:22:49.792 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-10-21 13:22:49.804 +05:30 [INF] Hosting environment: Development
+2026-10-21 13:22:49.805 +05:30 [INF] Content root path: C:\Users\Kaar User\Session\CollegeAdministrationAPI
+2026-10-21 13:23:00.546 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/v1 - null null
+2026-10-21 13:23:01.008 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 13:23:01.573 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2026-10-21 13:23:01.617 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2026-10-21 13:23:01.645 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - null null
+2026-10-21 13:23:01.645 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/_vs/browserLink - null null
+2026-10-21 13:23:01.645 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.js - null null
+2026-10-21 13:23:01.645 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - null null
+2026-10-21 13:23:01.657 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/v1 - 200 null text/html 1135.1182ms
+2026-10-21 13:23:01.684 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 13:23:01.689 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_framework/aspnetcore-browser-refresh.js - 200 14953 application/javascript; charset=utf-8 44.519ms
+2026-10-21 13:23:01.710 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 13:23:01.761 +05:30 [INF] Sending file with download name ''.
+2026-10-21 13:23:01.761 +05:30 [INF] Sending file with download name ''.
+2026-10-21 13:23:01.770 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2026-10-21 13:23:01.770 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2026-10-21 13:23:01.774 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.js - 304 null null 130.0138ms
+2026-10-21 13:23:01.778 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/scalar/scalar.aspnetcore.js - 304 null null 133.7887ms
+2026-10-21 13:23:01.786 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/_vs/browserLink - 200 null text/javascript; charset=UTF-8 140.4134ms
+2026-10-21 13:23:01.933 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/openapi/v1.json - null null
+2026-10-21 13:23:01.942 +05:30 [INF] Executing endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 13:23:02.058 +05:30 [INF] Executed endpoint 'HTTP: GET /openapi/{documentName}.json'
+2026-10-21 13:23:02.071 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/openapi/v1.json - 200 null application/json;charset=utf-8 138.7606ms
+2026-10-21 13:23:29.437 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7010/api/Enrollment - null null
+2026-10-21 13:23:29.650 +05:30 [INF] Executing endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 13:23:29.753 +05:30 [INF] Route matched with {action = "GetAllEnrollments", controller = "Enrollment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO]]] GetAllEnrollments() on controller CollegeAdministrationAPI.Controllers.EnrollmentController (CollegeAdministrationAPI).
+2026-10-21 13:23:30.132 +05:30 [INF] Fetching all enrollments
+2026-10-21 13:23:34.270 +05:30 [INF] Executed DbCommand (115ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [e].[EnrollmentId], [e].[CourseId], [e].[EnrollmentDate], [e].[Status], [e].[StudentId], [s].[StudentId], [s].[DateOfBirth], [s].[DepartmentId], [s].[Email], [s].[StudentName]
+FROM [Enrollments] AS [e]
+INNER JOIN [Students] AS [s] ON [e].[StudentId] = [s].[StudentId]
+2026-10-21 13:23:34.643 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Linq.Enumerable+ListSelectIterator`2[[CollegeAdministrationAPI.Models.Enrollment, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[CollegeAdministrationAPI.DTO.Enrollment.EnrollmentResponseDTO, CollegeAdministrationAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-10-21 13:23:34.683 +05:30 [INF] Executed action CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI) in 4915.3293ms
+2026-10-21 13:23:34.687 +05:30 [INF] Executed endpoint 'CollegeAdministrationAPI.Controllers.EnrollmentController.GetAllEnrollments (CollegeAdministrationAPI)'
+2026-10-21 13:23:34.709 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7010/api/Enrollment - 200 null application/json; charset=utf-8 5272.3166ms

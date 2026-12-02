@@ -19,17 +19,40 @@ using Scalar.AspNetCore;
 using System.Text;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
+using Serilog;
+
+Log.Logger = new LoggerConfiguration()
+    .MinimumLevel.Information()//store minimum level of info
+    .WriteTo.Console()
+    .WriteTo.File(
+        "Logs/log-.txt",
+        rollingInterval: RollingInterval.Day)//Creates a new log file for each day.
+    .CreateLogger();
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Host.UseSerilog();
 
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
+//to unview in shell schema
+//builder.Services.AddOpenApi(options =>
+//{
+//    options.AddOperationTransformer((operation, context, cancellationToken) =>
+//    {
+//        foreach (var response in operation.Responses.Values)
+//        {
+//            response.Content?.Clear();
+//        }
+
+//        return Task.CompletedTask;
+//    });
+//});
 
 builder.Services.AddDbContext<CollegeDbContext>(options =>
     options.UseSqlServer(
         builder.Configuration.GetConnectionString("CollegeDb")));
 
-builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();
+builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>();//dependency injections
 builder.Services.AddScoped<IDepartmentService, DepartmentService>();
 
 builder.Services.AddScoped<IStudentRepository, StudentRepository>();
@@ -98,7 +121,10 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.UseAuthentication();  
+app.UseDefaultFiles();// these 2 targets the front end
+app.UseStaticFiles();
+
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();

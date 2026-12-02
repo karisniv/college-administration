@@ -7,6 +7,7 @@ namespace CollegeAdministrationAPI.DTO.Enrollment
     {
         [Required]
         public int StudentId { get; set; }
+        
 
         [Required]
         public int CourseId { get; set; }

@@ -7,7 +7,7 @@ namespace CollegeAdministrationAPI.DTO.Course
     {
         [Required]
         [MaxLength(100)]
-        public string CourseName { get; set; } = string.Empty;
+       public string CourseName { get; set; } = string.Empty;
 
         [Required]
         [MaxLength(20)]

@@ -33,8 +33,9 @@ namespace CollegeAdministrationAPI.Controllers
 
             var response = enrollments.Select(e => new EnrollmentResponseDTO
             {
-                EnrollmentId = e.EnrollmentId,
-                StudentId = e.StudentId,
+                // EnrollmentId = e.EnrollmentId,
+                //StudentId = e.StudentId,
+                StudentName = e.Student?.StudentName ?? "Unknown",
                 CourseId = e.CourseId,
                 EnrollmentDate = e.EnrollmentDate,
                 Status = e.Status
@@ -54,8 +55,9 @@ namespace CollegeAdministrationAPI.Controllers
 
             var response = new EnrollmentResponseDTO
             {
-                EnrollmentId = enrollment.EnrollmentId,
-                StudentId = enrollment.StudentId,
+                //  EnrollmentId = enrollment.EnrollmentId,
+                //StudentId = enrollment.StudentId,
+                StudentName = enrollment.Student?.StudentName ?? "Unknown",
                 CourseId = enrollment.CourseId,
                 EnrollmentDate = enrollment.EnrollmentDate,
                 Status = enrollment.Status
@@ -71,6 +73,7 @@ namespace CollegeAdministrationAPI.Controllers
             var enrollment = new EnrollmentModel
             {
                 StudentId = request.StudentId,
+               
                 CourseId = request.CourseId,
                 EnrollmentDate = request.EnrollmentDate,
                 Status = request.Status
@@ -80,8 +83,9 @@ namespace CollegeAdministrationAPI.Controllers
 
             var response = new EnrollmentResponseDTO
             {
-                EnrollmentId = created.EnrollmentId,
-                StudentId = created.StudentId,
+                // EnrollmentId = created.EnrollmentId,
+                // StudentId = created.StudentId,
+                StudentName = created.Student?.StudentName ?? "Unknown",
                 CourseId = created.CourseId,
                 EnrollmentDate = created.EnrollmentDate,
                 Status = created.Status
@@ -101,7 +105,7 @@ namespace CollegeAdministrationAPI.Controllers
 
             if (existing == null)
                 return NotFound();
-
+           
             existing.StudentId = request.StudentId;
             existing.CourseId = request.CourseId;
             existing.EnrollmentDate = request.EnrollmentDate;

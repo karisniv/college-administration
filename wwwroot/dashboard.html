@@ -1,0 +1,368 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Administration Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body class="dashboard-page">
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-logo">🎓</div>
+                <h2>College Admin</h2>
+                <p>Management System</p>
+            </div>
+
+            <p class="nav-heading">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-link" data-section="overview">▦ Dashboard</a>
+                <a href="#" class="nav-link active" data-section="students">♙ Students</a>
+                <a href="#" class="nav-link" data-section="departments">▤ Departments</a>
+                <a href="#" class="nav-link" data-section="faculty">♧ Faculty</a>
+                <a href="#" class="nav-link" data-section="courses">▣ Courses</a>
+                <a href="#" class="nav-link" data-section="enrollments">☷ Enrollments</a>
+                <a href="#" class="nav-link" data-section="reports">▥ LINQ Reports</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p class="sidebar-help">College Administration API</p>
+                <button type="button" id="logoutButton" class="logout-button">↪ Logout</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="dashboard-header">
+                <div>
+                    <p class="eyebrow">COLLEGE MANAGEMENT</p>
+                    <h1 id="pageTitle">Students</h1>
+                    <p id="pageSubtitle">View and manage student records</p>
+                </div>
+                <div class="user-badge">
+                    <span class="user-avatar">A</span>
+                    <span>Administrator</span>
+                </div>
+            </header>
+
+            <!-- OVERVIEW -->
+            <section id="overviewSection" class="content-section" hidden>
+                <div class="welcome-card">
+                    <h2>Welcome to College Administration</h2>
+                    <p>Manage students, departments, faculty, courses and enrollments.</p>
+                </div>
+
+                <div class="summary-grid">
+                    <article class="summary-card">
+                        <span class="summary-icon">♙</span>
+                        <p>Total Students</p>
+                        <h3 id="studentCount">—</h3>
+                    </article>
+                    <article class="summary-card">
+                        <span class="summary-icon">▤</span>
+                        <p>Departments</p>
+                        <h3 id="departmentCount">—</h3>
+                    </article>
+                    <article class="summary-card">
+                        <span class="summary-icon">♧</span>
+                        <p>Faculty Members</p>
+                        <h3 id="facultyCount">—</h3>
+                    </article>
+                    <article class="summary-card">
+                        <span class="summary-icon">▣</span>
+                        <p>Courses</p>
+                        <h3 id="courseCount">—</h3>
+                    </article>
+                </div>
+            </section>
+
+            <!-- STUDENTS -->
+            <section id="studentsSection" class="content-section">
+                <div class="data-card">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Student Records</h2>
+                            <p id="studentMessage">Manage student records.</p>
+                        </div>
+                        <button class="primary-button" id="addStudentButton" type="button">+ Add Student</button>
+                    </div>
+
+                    <div id="studentFormContainer" class="form-container" hidden>
+                        <h3 id="studentFormTitle">Add Student</h3>
+                        <form id="studentForm">
+                            <input type="hidden" id="studentId">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="studentName">Student Name</label>
+                                    <input id="studentName" required maxlength="100">
+                                </div>
+                                <div class="form-group">
+                                    <label for="studentEmail">Email</label>
+                                    <input id="studentEmail" type="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="studentDob">Date of Birth</label>
+                                    <input id="studentDob" type="date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="studentDepartmentId">Department ID</label>
+                                    <input id="studentDepartmentId" type="number" min="1" required>
+                                </div>
+                            </div>
+                            <button class="primary-button" type="submit" id="saveStudentButton">Create Student</button>
+                            <button type="button" class="cancel-button" id="cancelStudentButton">Cancel</button>
+                        </form>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Date of Birth</th>
+                                    <th>Department ID</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="studentTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DEPARTMENTS -->
+            <section id="departmentsSection" class="content-section" hidden>
+                <div class="data-card">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Department Records</h2>
+                            <p id="departmentMessage">Manage department records.</p>
+                        </div>
+                        <button class="primary-button" id="addDepartmentButton" type="button">+ Add Department</button>
+                    </div>
+
+                    <div id="departmentFormContainer" class="form-container" hidden>
+                        <h3 id="departmentFormTitle">Add Department</h3>
+                        <form id="departmentForm">
+                            <input type="hidden" id="departmentId">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="departmentName">Department Name</label>
+                                    <input id="departmentName" required maxlength="100">
+                                </div>
+                                <div class="form-group">
+                                    <label for="departmentDescription">Description</label>
+                                    <input id="departmentDescription" maxlength="500">
+                                </div>
+                            </div>
+                            <button class="primary-button" type="submit" id="saveDepartmentButton">Create Department</button>
+                            <button type="button" class="cancel-button" id="cancelDepartmentButton">Cancel</button>
+                        </form>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead><tr><th>ID</th><th>Department Name</th><th>Description</th><th>Actions</th></tr></thead>
+                            <tbody id="departmentTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FACULTY -->
+            <section id="facultySection" class="content-section" hidden>
+                <div class="data-card">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Faculty Records</h2>
+                            <p id="facultyMessage">Manage faculty records.</p>
+                        </div>
+                        <button class="primary-button" id="addFacultyButton" type="button">+ Add Faculty</button>
+                    </div>
+
+                    <div id="facultyFormContainer" class="form-container" hidden>
+                        <h3 id="facultyFormTitle">Add Faculty</h3>
+                        <form id="facultyForm">
+                            <input type="hidden" id="facultyId">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="facultyName">Faculty Name</label>
+                                    <input id="facultyName" required maxlength="100">
+                                </div>
+                                <div class="form-group">
+                                    <label for="facultyEmail">Email</label>
+                                    <input id="facultyEmail" type="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="facultyDesignation">Designation</label>
+                                    <input id="facultyDesignation" required maxlength="100">
+                                </div>
+                                <div class="form-group">
+                                    <label for="facultyDepartmentId">Department ID</label>
+                                    <input id="facultyDepartmentId" type="number" min="1" required>
+                                </div>
+                            </div>
+                            <button class="primary-button" type="submit" id="saveFacultyButton">Create Faculty</button>
+                            <button type="button" class="cancel-button" id="cancelFacultyButton">Cancel</button>
+                        </form>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Designation</th>
+                                    <th>Department ID</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="facultyTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- COURSES -->
+            <section id="coursesSection" class="content-section" hidden>
+                <div class="data-card">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Course Records</h2>
+                            <p id="courseMessage">Manage course records.</p>
+                        </div>
+                        <button class="primary-button" id="addCourseButton" type="button">+ Add Course</button>
+                    </div>
+
+                    <div id="courseFormContainer" class="form-container" hidden>
+                        <h3 id="courseFormTitle">Add Course</h3>
+                        <form id="courseForm">
+                            <input type="hidden" id="courseId">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="courseName">Course Name</label>
+                                    <input id="courseName" required maxlength="100">
+                                </div>
+                                <div class="form-group">
+                                    <label for="courseCode">Course Code</label>
+                                    <input id="courseCode" required maxlength="20">
+                                </div>
+                                <div class="form-group">
+                                    <label for="courseCredits">Credits</label>
+                                    <input id="courseCredits" type="number" min="1" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="courseDepartmentId">Department ID</label>
+                                    <input id="courseDepartmentId" type="number" min="1" required>
+                                </div>
+                            </div>
+                            <button class="primary-button" type="submit" id="saveCourseButton">Create Course</button>
+                            <button type="button" class="cancel-button" id="cancelCourseButton">Cancel</button>
+                        </form>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Course Name</th>
+                                    <th>Course Code</th>
+                                    <th>Credits</th>
+                                    <th>Department ID</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="courseTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ENROLLMENTS -->
+            <section id="enrollmentsSection" class="content-section" hidden>
+                <div class="data-card">
+                    <div class="section-heading">
+                        <div>
+                            <h2>Enrollment Records</h2>
+                            <p id="enrollmentMessage">Manage enrollment records.</p>
+                        </div>
+                        <button class="primary-button" id="addEnrollmentButton" type="button">+ Add Enrollment</button>
+                    </div>
+
+                    <div id="enrollmentFormContainer" class="form-container" hidden>
+                        <h3 id="enrollmentFormTitle">Add Enrollment</h3>
+                        <form id="enrollmentForm">
+                            <input type="hidden" id="enrollmentId">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="enrollmentStudentId">Student ID</label>
+                                    <input id="enrollmentStudentId" type="number" min="1" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="enrollmentCourseId">Course ID</label>
+                                    <input id="enrollmentCourseId" type="number" min="1" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="enrollmentDate">Enrollment Date</label>
+                                    <input id="enrollmentDate" type="date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="enrollmentStatus">Status</label>
+                                    <select id="enrollmentStatus" required>
+                                        <option value="">Select status</option>
+                                        <option value="Active">Active</option>
+                                        <option value="Completed">Completed</option>
+                                        <option value="Pending">Pending</option>
+                                        <option value="Cancelled">Cancelled</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button class="primary-button" type="submit" id="saveEnrollmentButton">Create Enrollment</button>
+                            <button type="button" class="cancel-button" id="cancelEnrollmentButton">Cancel</button>
+                        </form>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Student ID</th>
+                                    <th>Course ID</th>
+                                    <th>Enrollment Date</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="enrollmentTable"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- REPORTS -->
+            <section id="reportsSection" class="content-section" hidden>
+                <div class="data-card">
+                    <h2>LINQ Reports</h2>
+                    <p>Results from your database queries.</p>
+                    <div id="reportResults"></div>
+                </div>
+            </section>
+
+            <footer class="dashboard-footer">
+                College Administration System · ASP.NET Core Web API
+            </footer>
+        </main>
+    </div>
+</body>
+</html>

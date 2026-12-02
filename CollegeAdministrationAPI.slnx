@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="../CollegeAdministrationAPI.Tests/CollegeAdministrationAPI.Tests.csproj" Id="02e02b17-5739-4f1d-b438-ad8ddef00992" />
   <Project Path="CollegeAdministrationAPI.csproj" />
 </Solution>

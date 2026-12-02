@@ -34,15 +34,16 @@ namespace CollegeAdministrationAPI.Controllers
             {
                 CourseId = c.CourseId,
                 CourseName = c.CourseName,
-                CourseCode = c.CourseCode,
+             CourseCode = c.CourseCode,
                 Credits = c.Credits,
                 DepartmentId = c.DepartmentId
             });
 
             return Ok(response);
         }
-
+        //[AllowAnonymous]--remove authorization
         [HttpGet("{id:int}")]
+        
         public async Task<ActionResult<CourseResponseDTO>> GetCourseById(int id)
         {
             var course = await _courseService.GetByIdAsync(id);
@@ -54,7 +55,7 @@ namespace CollegeAdministrationAPI.Controllers
             {
                 CourseId = course.CourseId,
                 CourseName = course.CourseName,
-                CourseCode = course.CourseCode,
+             CourseCode = course.CourseCode,
                 Credits = course.Credits,
                 DepartmentId = course.DepartmentId
             });
@@ -66,7 +67,7 @@ namespace CollegeAdministrationAPI.Controllers
         {
             var course = new CourseModel
             {
-                CourseName = request.CourseName,
+               CourseName = request.CourseName,
                 CourseCode = request.CourseCode,
                 Credits = request.Credits,
                 DepartmentId = request.DepartmentId
@@ -78,7 +79,7 @@ namespace CollegeAdministrationAPI.Controllers
             {
                 CourseId = created.CourseId,
                 CourseName = created.CourseName,
-                CourseCode = created.CourseCode,
+              CourseCode = created.CourseCode,
                 Credits = created.Credits,
                 DepartmentId = created.DepartmentId
             };
@@ -98,7 +99,7 @@ namespace CollegeAdministrationAPI.Controllers
             if (existing == null)
                 return NotFound();
 
-            existing.CourseName = request.CourseName;
+           existing.CourseName = request.CourseName;
             existing.CourseCode = request.CourseCode;
             existing.Credits = request.Credits;
             existing.DepartmentId = request.DepartmentId;

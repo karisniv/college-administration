@@ -1,0 +1,59 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | College Administration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body class="auth-page">
+    <main class="auth-container">
+        <section class="auth-brand">
+            <div class="brand-logo">🎓</div>
+            <h1>Join College Administration</h1>
+            <p>Create your account to access the college management dashboard.</p>
+            <div class="brand-features">
+                <p>✓ Secure account registration</p>
+                <p>✓ Password hashing on the server</p>
+                <p>✓ Protected student records</p>
+            </div>
+        </section>
+
+        <section class="auth-card">
+            <h2>Create Account</h2>
+            <p class="muted">Enter your details to get started.</p>
+
+            <form id="registerForm">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username"
+                       placeholder="Enter your username"
+                       maxlength="100" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email"
+                       maxlength="150" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                       placeholder="At least 8 characters"
+                       minlength="8" required>
+
+                <p id="message" class="form-message" role="status"></p>
+
+                <button type="submit" class="primary-button">
+                    Register
+                </button>
+            </form>
+
+            <p class="auth-footer">
+                Already registered?
+                <a href="index.html">Sign in</a>
+            </p>
+        </section>
+    </main>
+</body>
+</html>

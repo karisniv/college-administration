@@ -3,9 +3,10 @@ namespace CollegeAdministrationAPI.DTO.Enrollment
 {
     public class EnrollmentResponseDTO
     {
-        public int EnrollmentId { get; set; }
+       // public int EnrollmentId { get; set; }
 
-        public int StudentId { get; set; }
+      //  public int StudentId { get; set; }
+        public string StudentName { get; set; } = string.Empty;
 
         public int CourseId { get; set; }
 

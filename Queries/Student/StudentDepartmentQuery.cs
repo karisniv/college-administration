@@ -1,6 +1,7 @@
 ﻿
-using Microsoft.EntityFrameworkCore;
 using CollegeAdministrationAPI.Data;
+using CollegeAdministrationAPI.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace CollegeAdministrationAPI.Queries.Student
 {
@@ -30,6 +31,28 @@ namespace CollegeAdministrationAPI.Queries.Student
 
             return result;
         }
+        //        from s in Students
+        //join d in Departments
+        //    on s.DepartmentId equals d.DepartmentId
+        //select new
+        //{
+        //            s.StudentId,
+        //    s.StudentName,
+        //    d.DepartmentName
+        //        }
+
+
+
+//        from s in Students
+//        join d in Departments
+//            on s.DepartmentId equals d.DepartmentId
+//        where d.DepartmentId == 1
+//select new
+//{
+//            s.StudentId,
+//    s.StudentName,
+//    d.DepartmentName
+//        }
 
     }
 }

@@ -1,4 +1,5 @@
-﻿using CollegeAdministrationAPI.DTO.Auth;
+﻿
+using CollegeAdministrationAPI.DTO.Auth;
 using CollegeAdministrationAPI.Services.Auth;
 using Microsoft.AspNetCore.Mvc;
 
@@ -25,13 +26,11 @@ namespace CollegeAdministrationAPI.Controllers
         {
             try
             {
-                var response = await _authService.RegisterAsync(request);
+                await _authService.RegisterAsync(request);
 
                 _logger.LogInformation(
-                    "User registered successfully. UserId: {UserId}",
-                    response.UserId);
+                    "User registered successfully.");
 
-                // Do not return the JWT until login succeeds.
                 return Ok(new
                 {
                     message = "Registration successful. Please log in."
@@ -51,11 +50,9 @@ namespace CollegeAdministrationAPI.Controllers
             {
                 var response = await _authService.LoginAsync(request);
 
-                _logger.LogInformation(
-                    "User login successful. UserId: {UserId}",
-                    response.UserId);
+                _logger.LogInformation("User login successful.");
 
-                return Ok(response);
+                return Content(response.Token, "text/plain");
             }
             catch (UnauthorizedAccessException)
             {

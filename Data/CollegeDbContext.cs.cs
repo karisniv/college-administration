@@ -24,16 +24,16 @@ namespace CollegeAdministrationAPI.Data
             base.OnModelCreating(modelBuilder);
 
             modelBuilder.Entity<Enrollment>()
-                .HasOne(e => e.Student)
-                .WithMany()
-                .HasForeignKey(e => e.StudentId)
-                .OnDelete(DeleteBehavior.NoAction);
+                .HasOne(e => e.Student)//has 1 student id
+                .WithMany()//with many enrollment records
+                .HasForeignKey(e => e.StudentId)//id is foreign key
+                .OnDelete(DeleteBehavior.NoAction);//not to delete directly
 
             modelBuilder.Entity<Enrollment>()
-                .HasOne(e => e.Course)
-                .WithMany()
-                .HasForeignKey(e => e.CourseId)
-                .OnDelete(DeleteBehavior.NoAction);
+                .HasOne(e => e.Course)//has 1 course
+                .WithMany()//many enrollment rec,
+                .HasForeignKey(e => e.CourseId)//its foreign key
+                .OnDelete(DeleteBehavior.NoAction);//not delete directly
         }
     }
 }
